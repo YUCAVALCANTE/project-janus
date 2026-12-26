@@ -40,6 +40,10 @@ section{scroll-margin-top:20px}
 .refs li{padding-block:14px;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent)}
 .refs a{font-weight:600}
 .refs span span{display:block}
+.tec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px}
+.tec dt{font-size:.9375rem}
+.tec dd{font-weight:600;font-size:1.125rem;line-height:1.45}
+.tec-n{margin-top:22px;font-size:.875rem;opacity:.85}
 .irmaos{display:flex;flex-wrap:wrap;gap:6px 22px}
 .irmaos a{min-height:36px;display:inline-flex;align-items:center}
 .rodape{padding-block:56px 44px;font-size:.9375rem}
@@ -106,6 +110,15 @@ td.mudou{background:var(--acao);color:#fff;font-weight:600}
 .rodape{background:var(--acao);color:#fdf6ea;--foco:#fdf6ea}
 .rodape h2{font-size:1.75rem;margin:36px 0 8px}
 .creditos{margin-top:32px;font-size:.875rem}.creditos ul{display:flex;flex-wrap:wrap;gap:4px 24px}
+/* tecnologia */
+.tecn{padding-block:clamp(40px,5vw,72px)}
+.aviso{border:5px double var(--tinta);padding:clamp(22px,3vw,40px) clamp(18px,3vw,40px);text-align:center}
+.aviso h2{margin-bottom:24px}
+.tec{grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--tinta)}
+.tec div{padding:20px clamp(12px,2vw,28px) 24px}.tec div+div{border-left:1px solid var(--tinta)}
+.tec dt{font:italic 400 1.0625rem/1.4 var(--titulo)}.tec dd{font:700 clamp(1.25rem,2vw,1.625rem)/1.25 var(--titulo);letter-spacing:-.015em;margin-top:8px;text-wrap:balance}
+.tec-n{opacity:1;margin-top:18px}
+@media (max-width:820px){.tec{grid-template-columns:1fr}.tec div+div{border-left:0;border-top:1px solid var(--tinta)}}
 @media (max-width:820px){
 .capa h1{font-size:29vw}
 #porque,.lab-g,.met,.colunas{grid-template-columns:1fr}
